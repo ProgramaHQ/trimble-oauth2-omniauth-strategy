@@ -3,7 +3,7 @@ PATH
   specs:
     omniauth-trimble-oauth2 (0.1.0)
       jwt (>= 2.0, < 4.0)
-      omniauth-oauth2 (~> 1.7.1)
+      omniauth-oauth2 (~> 1.7)
 
 GEM
   remote: https://rubygems.org/
